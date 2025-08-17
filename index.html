@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake RPG - Великая Выпечная Война</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/phaser/3.70.0/phaser.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #1a1a2e;
+        }
+        #game-container {
+            border: 2px solid #eee;
+        }
+    </style>
+</head>
+<body>
+    <div id="game-container"></div>
+
+    <script type="module">
+        import { startGame } from './js/game.js';
+        
+        // Запускаем игру
+        const game = startGame();
+    </script>
+
+    <script async defer src="https://buttons.github.io/buttons.js"></script>
+    
+    <!-- Кнопка -->
+    <p class="github-footer-simple">Оцени игру:
+        <a class="github-button" 
+           href="https://github.com/petrarka/snake-game" 
+           data-color-scheme="no-preference: light; light: light; dark: dark;" 
+           data-size="large" 
+           data-show-count="true" 
+           aria-label="Star snake-game on GitHub">Star</a>
+    </p>
+    
+    <style>
+    .github-footer-simple {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      text-align: center;
+      margin: 0;
+      font-size: 16px;
+      z-index: 1000;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8); /* Тень для читаемости */
+    }
+    </style>
+
+  
+</body>
+</html>
