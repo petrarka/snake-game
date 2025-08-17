@@ -341,6 +341,10 @@ export class WorldMap extends Phaser.Scene {
                     this.map[currentPos.y][currentPos.x] = 'chest';
                     this.mapRenderer.updateRoomDisplay(currentPos.x, currentPos.y, this.map);
                 }
+                this.scene.start('VictoryScene', {
+                    finalScore: this.score,
+                    soundEnabled: !this.sound.mute
+                });
                 
                 // Проверяем, все ли боссы побеждены
                 if (this.checkGameVictory()) {
